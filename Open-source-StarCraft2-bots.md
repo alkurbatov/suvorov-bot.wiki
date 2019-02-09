@@ -25,6 +25,9 @@ A very simple Starcraft 2 AI Bot.
 * [YoStalkBot](https://github.com/ImpulseCloud/YoStalkBot)
 A very simple Starcraft 2 AI Bot, forked from yannTM's YoBot, based itself on CryptBot. It does a dirty 3 gate rush with zealots and stalkers.
 
+* [alice_of_atlantis ](https://github.com/BobOfAtlantis/alice_of_atlantis)
+RL pysc2 bot.
+
 * [commandcenter](https://github.com/davechurchill/commandcenter)
 CommandCenter is a StarCraft AI bot that can play both StarCraft: Broodwar and StarCraft 2.
 
