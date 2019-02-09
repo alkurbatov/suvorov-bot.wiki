@@ -16,6 +16,8 @@
 
 * [YoStalkBot](https://github.com/ImpulseCloud/YoStalkBot) - a very simple Starcraft 2 AI Bot, forked from yannTM's YoBot, based itself on CryptBot. It does a dirty 3 gate rush with zealots and stalkers.
 
+* [zerGG](https://github.com/Mirith/zerGG) - modified version of CommandCenter for Zerg. Overall strategy is two-base all-in with Roaches, Queens, and Nydus network into enemy's main base.
+
 * [alice_of_atlantis ](https://github.com/BobOfAtlantis/alice_of_atlantis) - RL pysc2 bot.
 
 * [commandcenter](https://github.com/davechurchill/commandcenter) - a StarCraft AI bot that can play both StarCraft: Broodwar and StarCraft 2.
