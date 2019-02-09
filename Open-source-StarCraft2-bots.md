@@ -1,17 +1,41 @@
-* CommandCenter is a StarCraft AI bot that can play both StarCraft: Broodwar and StarCraft 2.
-[Source code](https://github.com/davechurchill/commandcenter)
+* [AdditionalPylons](https://github.com/mindme333/AdditionalPylons)
+Starcraft 2 Bot written in python using the python-sc2 API. Uses intelligence gathered to build a response with units to counter the known enemy units.
 
-* The Terran bot plays macro bio. A notable feature is the drop play.
-[Source code](https://github.com/Archiatrus/5minBot)
+* [BotWithAPlan](https://github.com/ddelamare/BotWithAPlan)
+A Goal Oriented Bot for Starcraft II.
 
-* An example for how to use the LadderManager bots.
-[Source code](https://github.com/Cryptyc/CryptBot)
+* [ByunJR](https://github.com/IanGallacher/ByunJR)
+Proxy Reaper Bot, based off of CommandCenter.
 
-* Proxy Reaper Bot, based off of CommandCenter.
-[Source code](https://github.com/IanGallacher/ByunJR)
+* [CryptBot](https://github.com/Cryptyc/CryptBot)
+An example for how to use the LadderManager bots.
 
-* This bot is built on top of CommandCenter. The main improvements over CommandCenter is the micro management of units in combat, notably the focus fire, dancing and kiting.
-[Source code](https://github.com/RaphaelRoyerRivard/MicroMachine)
+* [FradBot](https://github.com/DonThompson/FradBot)
+Beginner Starcraft2 Bot.
 
-* A Goal Oriented Bot for Starcraft II.
-[Source code](https://github.com/ddelamare/BotWithAPlan)
+* [JackBot](https://github.com/Matuiss2/JackBot)
+This bot does an early aggression, then tries to make a transition to hydralisks then ultralisks.
+
+* [MicroMachine](https://github.com/RaphaelRoyerRivard/MicroMachine)
+This bot is built on top of CommandCenter. The main improvements over CommandCenter is the micro management of units in combat, notably the focus fire, dancing and kiting.
+
+* [YoBot](https://github.com/yanntm/YoBot)
+A very simple Starcraft 2 AI Bot.
+
+* [YoStalkBot](https://github.com/ImpulseCloud/YoStalkBot)
+A very simple Starcraft 2 AI Bot, forked from yannTM's YoBot, based itself on CryptBot. It does a dirty 3 gate rush with zealots and stalkers.
+
+* [commandcenter](https://github.com/davechurchill/commandcenter)
+CommandCenter is a StarCraft AI bot that can play both StarCraft: Broodwar and StarCraft 2.
+
+* [h3nnn4n-sc2-ai](https://github.com/h3nnn4n/h3nnn4n-sc2-ai)
+Mad Upside Down Llama.
+
+* [lucid_ai](https://github.com/LostLucidity/lucid_ai)
+Sc2 bot using the python-sc2 library. Introduced by sendex machine learning tutorial. Current folder structure follows python-sc2-ladder to allow uploading to sc2ladderserver.
+
+* [seebot2](https://bitbucket.org/AiSee/seebot2)
+Starcraft 2 protoss bot coded in Python 3.6.
+
+* [5minBot](https://github.com/Archiatrus/5minBot)
+The Terran bot plays macro bio. A notable feature is the drop play.
