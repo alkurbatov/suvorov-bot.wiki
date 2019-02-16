@@ -12,6 +12,8 @@
 
 * [MicroMachine](https://github.com/RaphaelRoyerRivard/MicroMachine) - this bot is built on top of CommandCenter. The main improvements over CommandCenter is the micro management of units in combat, notably the focus fire, dancing and kiting.
 
+* [SLUDGEMENT](https://github.com/Blodir/SLUDGEMENT) - the Starcraft 2 AI that won the Reaktor Artificial Overmind competition 15.2.2019.
+
 * [YoBot](https://github.com/yanntm/YoBot) - a very simple Starcraft 2 AI Bot.
 
 * [YoStalkBot](https://github.com/ImpulseCloud/YoStalkBot) - a very simple Starcraft 2 AI Bot, forked from yannTM's YoBot, based itself on CryptBot. It does a dirty 3 gate rush with zealots and stalkers.
