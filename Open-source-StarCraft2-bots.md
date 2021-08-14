@@ -1,5 +1,3 @@
-* [AdditionalPylons](https://github.com/mindme333/AdditionalPylons) - Starcraft 2 Bot written in python using the python-sc2 API. Uses intelligence gathered to build a response with units to counter the known enemy units.
-
 * [BotWithAPlan](https://github.com/ddelamare/BotWithAPlan) - a Goal Oriented Bot for Starcraft II.
 
 * [ByunJR](https://github.com/IanGallacher/ByunJR) - proxy Reaper Bot, based off of CommandCenter.
@@ -9,8 +7,6 @@
 * [FradBot](https://github.com/DonThompson/FradBot) - beginner Starcraft2 Bot.
 
 * [JackBot](https://github.com/Matuiss2/JackBot) - this bot does an early aggression, then tries to make a transition to hydralisks then ultralisks.
-
-* [MicroMachine](https://github.com/RaphaelRoyerRivard/MicroMachine) - this bot is built on top of CommandCenter. The main improvements over CommandCenter is the micro management of units in combat, notably the focus fire, dancing and kiting.
 
 * [SLUDGEMENT](https://github.com/Blodir/SLUDGEMENT) - the Starcraft 2 AI that won the Reaktor Artificial Overmind competition 15.2.2019.
 
